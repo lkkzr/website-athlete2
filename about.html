@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Athlete — О нас</title>
+    <meta name="description" content="Информация о фитнес-клубе Athlete — команда, миссия, опыт тренеров и ценности клуба.">
+    <meta name="keywords" content="фитнес клуб, спортзал, тренировки, тренеры, здоровье, Athlete">
+
+    <!-- Стили -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Защита от копирования -->
+    <script>
+        document.addEventListener("contextmenu", event => event.preventDefault());
+        document.addEventListener("copy", event => event.preventDefault());
+        document.addEventListener("cut", event => event.preventDefault());
+    </script>
+</head>
+
+<body>
+
+    <!-- Навигация -->
+    <header class="about-header">
+        <div class="container">
+            <a class="logo" href="index.html">Athlete</a>
+            <button id="navToggle" class="nav-toggle" aria-label="Открыть меню">
+                <span class="hamburger"></span>
+            </button>
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html" class="active">О нас</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Герой-секция -->
+        <section class="about-hero">
+            <div class="container">
+                <h1>О фитнес-клубе Athlete</h1>
+                <p>Место, где рождаются чемпионы. Более 10 лет помогаем людям становиться лучше, сильнее и здоровее</p>
+            </div>
+            <div class="about-image">
+                        <img src="assets/images/about-image.jpg" alt="О нас - Athlete">
+                    </div>
+        </section>
+
+        <!-- Наша миссия -->
+        <section class="about-content">
+            <div class="container">
+                <div class="about-mission">
+                    <div class="mission-text">
+                        <h2>Наша миссия</h2>
+                        <p>
+                            Фитнес-клуб <strong>Athlete</strong> создан для тех, кто ценит здоровье, динамику и комфорт.
+                            Мы помогаем людям достигать спортивных целей, улучшать физическую форму и менять свою жизнь к лучшему.
+                        </p>
+                        <p>
+                            Наш девиз: "Каждый может стать спортсменом". Мы верим, что регулярные тренировки и здоровый 
+                            образ жизни доступны каждому, независимо от возраста и уровня подготовки.
+                        </p>
+                        <a href="services.html" class="btn">
+                            <i class="fas fa-dumbbell"></i> Начать тренировки
+                        </a>
+                    </div>
+                    <div class="mission-image">
+                        <img src="assets/images/about-mission.jpg" alt="Тренировочный зал Athlete">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Наши преимущества -->
+    <section class="advantages">
+        <div class="container">
+            <h2>Почему выбирают нас?</h2>
+            <div class="advantages-grid">
+                <!-- Первый ряд -->
+                <div class="row">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h3>Современное оборудование</h3>
+                        <p>Тренажёры премиум-класса от ведущих мировых брендов: Technogym, Life Fitness, Hammer Strength.</p>
+                    </div>
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Профессиональные тренеры</h3>
+                        <p>Сертифицированные специалисты с высшим спортивным образованием и опытом работы от 5 лет.</p>
+                    </div>
+                </div>
+                
+                <!-- Второй ряд -->
+                <div class="row">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Разнообразие программ</h3>
+                        <p>Более 20 направлений тренировок: от йоги и пилатеса до функционального тренинга и кроссфита.</p>
+                    </div>
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3>Комфортная инфраструктура</h3>
+                        <p>Сауна, массаж, фитнес-бар, зоны отдыха, детская комната и собственная парковка.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="gallery-section" id="training-rooms" ></section>
+        <div class="container">
+            <h2>Наша инфраструктура</h2>
+            <p>Современные залы, комфортные зоны отдыха и все необходимое для ваших тренировок</p>
+
+            <div class="gallery-carousel">
+
+                <div class="carousel-container">
+
+                    <div class="carousel-slide active">
+                        <img src="assets/images/gym-hall.jpg" alt="Тренажерный зал Athlete">
+                        <div class="slide-caption">
+                            <h3>Тренажерный зал</h3>
+                            <p>Современное оборудование Technogym</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="assets/images/pool.jpg" alt="Бассейн">
+                        <div class="slide-caption">
+                            <h3>Бассейн</h3>
+                            <p>25-метровый бассейн с раздельными дорожками</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="assets/images/sauna.jpg" alt="Сауна и SPA">
+                        <div class="slide-caption">
+                            <h3>Сауна и SPA</h3>
+                            <p>Финская сауна, хамам и зона релаксации</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="assets/images/bar.jpg" alt="Фитнес-бар">
+                        <div class="slide-caption">
+                            <h3>Фитнес-бар</h3>
+                            <p>Полезное питание и смузи после тренировок</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="assets/images/yoga.jpg" alt="Зал для групповых занятий">
+                        <div class="slide-caption">
+                            <h3>Зал для групповых занятий</h3>
+                            <p>Йога, пилатес и функциональные тренировки</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="assets/images/locker-room.jpg" alt="Раздевалки">
+                        <div class="slide-caption">
+                            <h3>Раздевалки</h3>
+                            <p>Просторные раздевалки с индивидуальными шкафчиками</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Кнопки -->
+                <button class="carousel-btn prev-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <!-- Индикаторы -->
+                <div class="carousel-indicators">
+                    <button class="indicator active" data-slide="0"></button>
+                    <button class="indicator" data-slide="1"></button>
+                    <button class="indicator" data-slide="2"></button>
+                    <button class="indicator" data-slide="3"></button>
+                    <button class="indicator" data-slide="4"></button>
+                    <button class="indicator" data-slide="5"></button>
+                </div>
+
+                <!-- Автоплей -->
+                <div class="carousel-controls">
+                    <button class="play-btn" id="playCarousel">
+                        <i class="fas fa-play"></i>
+                    </button>
+
+                    <button class="pause-btn" id="pauseCarousel" style="display:none;">
+                        <i class="fas fa-pause"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+    </body>
+    </html>
+
+
+        <!-- Наша команда -->
+        <section class="team-section"  id="team"></section>
+            <div class="container">
+                <h2>Наша команда</h2>
+                <p>Тренеры Athlete — это специалисты с многолетним опытом, участники соревнований, дипломированные инструкторы и настоящие мотиваторы.</p>
+                
+                <div class="team-container">
+                    <div class="team-card">
+                        <img src="assets/images/trainer1.jpg" alt="Ирина Смирнова" class="team-image">
+                        <h3>Ирина Смирнова</h3>
+                        <div class="team-role">Тренер по фитнесу и пилатесу</div>
+                        <p>Мастер спорта по художественной гимнастике. Опыт работы — 8 лет. Специалист по коррекции осанки и реабилитации.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="assets/images/trainer2.jpg" alt="Алексей Иванов" class="team-image">
+                        <h3>Алексей Иванов</h3>
+                        <div class="team-role">Персональный тренер по силовым тренировкам</div>
+                        <p>Кандидат в мастера спорта по пауэрлифтингу. Опыт работы — 10 лет. Специализируется на наборе мышечной массы.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="assets/images/trainer3.jpg" alt="Мария Ковалёва" class="team-image">
+                        <h3>Мария Ковалёва</h3>
+                        <div class="team-role">Инструктор по йоге</div>
+                        <p>Сертифицированный инструктор по хатха-йоге и йоге Айенгара. Опыт работы — 6 лет. Проводит занятия для всех уровней подготовки.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Статистика -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>10+</h3>
+                        <p>Лет на рынке</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>5 000+</h3>
+                        <p>Довольных клиентов</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>25+</h3>
+                        <p>Профессиональных тренеров</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>20+</h3>
+                        <p>Направлений тренировок</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Призыв к действию -->
+        <section class="about-cta">
+            <div class="container">
+                <h2>Готовы изменить свою жизнь?</h2>
+                <p>Присоединяйтесь к сообществу Athlete и начните свой путь к здоровью и силе уже сегодня!</p>
+                <div class="cta-buttons">
+                    <a href="contacts.html#feedback-form" class="btn">
+                        <i class="fas fa-phone"></i> Записаться на консультацию
+                    </a>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2025 Athlete Fitness Club | athlete.com</p>
+            <p>Клиентов онлайн: <span id="onlineUsers">0</span></p>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/onlineUsers.js"></script>
+    
+    <!-- Скрипт для динамической шапки -->
+    <script>
+        // Изменение шапки при скролле
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.about-header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Мобильное меню
+        const menuToggle = document.getElementById('menuToggle');
+        const menu = document.querySelector('.menu');
+        
+        if (menuToggle && menu) {
+            menuToggle.addEventListener('click', function() {
+                menu.classList.toggle('active');
+                menuToggle.textContent = menu.classList.contains('active') ? '✕' : '☰';
+            });
+            
+            // Закрытие меню при клике на ссылку
+            document.querySelectorAll('.menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.remove('active');
+                    menuToggle.textContent = '☰';
+                });
+            });
+        }
+    </script>
+
+</body>
+</html>

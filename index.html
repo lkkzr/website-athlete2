@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Athlete — фитнес-клуб в вашем городе</title>
+  <meta name="description" content="Athlete — современный фитнес-клуб: тренировки, персональные тренеры, групповые занятия, залы и SPA." />
+  <meta name="keywords" content="фитнес, тренажерный зал, персональный тренер, групповые занятия, спорт, здоровье, athlete" />
+
+  <!-- Централизованная стилизация -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  
+  <!-- Font Awesome для иконок -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico" />
+
+</head>
+<body>
+  <header class="services-header">
+    <div class="container">
+      <a href="#" onclick="location.reload(); return false;">
+    <div class="logo">Athlete</div>
+</a>
+      <nav class="main-nav">
+        <a href="services.html">Услуги</a>
+        <a href="about.html">О клубе</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <button id="menuToggle" class="menu-toggle" aria-label="Открыть меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+    <div class="hero-content container">
+        <h1>Добро пожаловать в Athlete</h1>
+        <p>Тренируйтесь с профессионалами, достигайте целей быстрее!</p>
+        <a href="services.html" class="btn-primary">Наши услуги</a>
+    </div>
+    <div class="hero-image">
+        <img src="assets/images/hero-main.jpg" alt="Главное изображение Athlete">
+      </div>
+    </section>
+</section>
+
+
+    <!-- Кликабельные карточки с якорями -->
+   <section class="features">
+    <div class="container">
+        <!-- Карточка 1: Персональные тренеры -->
+        <a href="about.html#team" class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-user-tie"></i>
+            </div>
+            <h2>Персональные тренеры</h2>
+            <p>Индивидуальный план тренировок, питание и поддержка 24/7 от сертифицированных специалистов</p>
+            <span class="card-link">
+                Подробнее <i class="fas fa-arrow-right"></i>
+            </span>
+        </a>
+          <!-- Карточка 2: Групповые занятия -->
+          <a href="services.html#group-training" class="feature-card">
+              <div class="feature-icon">
+                  <i class="fas fa-users"></i>
+              </div>
+              <h2>Групповые занятия</h2>
+              <p>Функциональные тренировки, йога, пилатес, TRX и многое другое. Занятия для любого уровня подготовки</p>
+              <span class="card-link">
+                  Подробнее <i class="fas fa-arrow-right"></i>
+              </span>
+          </a>
+
+          <!-- Карточка 3: Современное оборудование -->
+          <a href="about.html#training-rooms" class="feature-card">
+              <div class="feature-icon">
+                  <i class="fas fa-dumbbell"></i>
+              </div>
+              <h2>Современное оборудование</h2>
+              <p>Тренажёры ведущих мировых брендов: Technogym, Life Fitness, Hammer Strength и другие</p>
+              <span class="card-link">
+                  Посмотреть залы <i class="fas fa-arrow-right"></i>
+              </span>
+          </a>
+      </div>
+    </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Athlete — все права защищены.</p>
+      <p>Клиентов онлайн: <span id="onlineUsers">0</span></p>
+    </div>
+  </footer>
+
+  <!-- Центральный скрипт -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

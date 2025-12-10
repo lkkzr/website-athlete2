@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Athlete — Услуги</title>
+    <meta name="description" content="Услуги фитнес-клуба Athlete: тренажерный зал, групповые тренировки, персональные занятия, йога и многое другое.">
+    <meta name="keywords" content="фитнес услуги, спортзал, тренировки, групповые занятия, йога, Athlete">
+
+    <!-- Стили -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Защита от копирования -->
+    <script>
+        document.addEventListener("contextmenu", event => event.preventDefault());
+        document.addEventListener("copy", event => event.preventDefault());
+        document.addEventListener("cut", event => event.preventDefault());
+    </script>
+</head>
+
+<body>
+<header class="services-header">
+    <div class="container">
+
+        <a class="logo" href="index.html">Athlete</a>
+
+        <!-- Один правильный бургер -->
+        <button id="navToggle" class="nav-toggle" aria-label="Открыть меню">
+            <span class="hamburger"></span>
+        </button>
+
+        <!-- Главное меню -->
+        <nav id="mainNav" class="main-nav">
+            <ul class="menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="services.html" class="active">Услуги</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+    <!-- Основное содержание -->
+    <main>
+        <!-- Герой-секция -->
+        <section class="services-hero">
+            <div class="container">
+                <h1>Наши услуги</h1>
+                <p>Профессиональные тренировки и дополнительные услуги для достижения ваших фитнес-целей</p>
+            </div>
+            <div class="services-image">
+                        <img src="assets/images/services-image.jpg" alt="Athlete: Услуги">
+                    </div>
+        </section>
+
+        <!-- Блоки услуг -->
+        <section class="services-content">
+            <div class="container">
+                <div class="services-grid">
+                    <!-- Тренажёрный зал -->
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h3>Тренажёрный зал</h3>
+                        <p>Просторный зал с современными тренажёрами для силовых и функциональных тренировок.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Техника Technogym</i>
+                            <li><i class="fas fa-check"></i> Кардиозона</i>
+                            <li><i class="fas fa-check"></i> Свободные веса</i>
+                            </ul>
+                        <div class="service-price">от 1 500 ₽/месяц</div>
+                        <a href="contacts.html#feedback-form" class="service-cta">
+                            Записаться на экскурсию <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <!-- Персональные тренировки -->
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Персональные тренировки</h3>
+                        <p>Индивидуальные занятия с сертифицированными тренерами для достижения ваших целей.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Индивидуальная программа</li>
+                            <li><i class="fas fa-check"></i> Коррекция питания</li>
+                            <li><i class="fas fa-check"></i> Контроль прогресса</li>
+                            <li><i class="fas fa-check"></i> Поддержка 24/7</li>
+                        </ul>
+                        <div class="service-price">от 1 200 ₽/занятие</div>
+                        <a href="contacts.html#feedback-form" class="service-cta">
+                            Записаться на тренировку <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <!-- Групповые занятия -->
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Групповые занятия</h3>
+                        <p>Энергичные тренировки в группе под руководством профессиональных инструкторов.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Йога и пилатес</li>
+                            <li><i class="fas fa-check"></i> Функциональный тренинг</li>
+                            <li><i class="fas fa-check"></i> Кардио-фитнес</li>
+                            <li><i class="fas fa-check"></i> TRX тренировки</li>
+                        </ul>
+                        <div class="service-price">от 300 ₽/занятие</div>
+                        <a href="contacts.html#feedback-form" class="service-cta">
+                            Узнать расписание <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <!-- Дополнительные услуги -->
+                    <article class="service-card featured">
+                        <div class="service-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3>Дополнительные услуги</h3>
+                        <p>Все необходимое для полного восстановления и комфорта после тренировок.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Профессиональный массаж</li>
+                            <li><i class="fas fa-check"></i> Финская сауна и хамам</li>
+                            <li><i class="fas fa-check"></i> Фитнес-бар</li>
+                            <li><i class="fas fa-check"></i> Консультации диетолога</li>
+                        </ul>
+                        <div class="service-price">Цены по запросу</div>
+                        <a href="contacts.html#feedback-form" class="service-cta">
+                            Узнать подробнее <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Призыв к действию -->а
+        <section class="cta-section">
+            <div class="container">
+                <h2>Готовы начать тренировки?</h2>
+                <p>Запишитесь на первую бесплатную тренировку и получите индивидуальную консультацию от нашего тренера</p>
+                <a href="contacts.html#feedback-form" class="cta-button">
+                    <i class="fas fa-calendar-check"></i> Записаться на бесплатную тренировку
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2025 Athlete Fitness Club | athlete.com</p>
+            <p>Клиентов онлайн: <span id="onlineUsers">0</span></p>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/onlineUsers.js"></script>
+    
+    <!-- Скрипт для динамической шапки -->
+    <script>
+        // Изменение шапки при скролле
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.services-header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Мобильное меню
+        const menuToggle = document.getElementById('menuToggle');
+        const menu = document.querySelector('.menu');
+        
+        if (menuToggle && menu) {
+            menuToggle.addEventListener('click', function() {
+                menu.classList.toggle('active');
+                menuToggle.textContent = menu.classList.contains('active') ? '✕' : '☰';
+            });
+            
+            // Закрытие меню при клике на ссылку
+            document.querySelectorAll('.menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.remove('active');
+                    menuToggle.textContent = '☰';
+                });
+            });
+        }
+    </script>
+
+</body>
+</html>

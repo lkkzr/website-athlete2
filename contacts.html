@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Athlete — Контакты</title>
+    <meta name="description" content="Контакты фитнес-клуба Athlete: адрес, телефон, email, карта проезда и форма обратной связи.">
+    <meta name="keywords" content="контакты, фитнес клуб, адрес, телефон, Athlete">
+
+    <!-- Стили -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Защита от копирования -->
+    <script>
+        document.addEventListener("contextmenu", event => event.preventDefault());
+        document.addEventListener("copy", event => event.preventDefault());
+        document.addEventListener("cut", event => event.preventDefault());
+    </script>
+</head>
+
+<body>
+
+    <!-- Навигация -->
+    <header class="contacts-header">
+        <div class="container">
+            <a class="logo" href="index.html">Athlete</a>
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="contacts.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+            <button id="menuToggle" class="menu-toggle" aria-label="Открыть меню">☰</button>
+        </div>
+    </header>
+
+    <!-- Контент -->
+    <main>
+        <!-- Герой-секция -->
+        <section class="contacts-hero">
+            <div class="container">
+                <h1>Контакты</h1>
+                <p>Свяжитесь с нами любым удобным способом. Мы всегда готовы ответить на ваши вопросы!</p>
+            </div>
+            <div class="contacts-image">
+                        <img src="assets/images/contacts-image.jpg" alt="Athlete: Контакты">
+                    </div>
+        </section>
+
+        <!-- Контактная информация -->
+        <section class="contacts-content">
+            <div class="container">
+                <div class="contacts-grid">
+                    <!-- Контактная информация -->
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-address-book"></i>
+                        </div>
+                        <h2>Контактная информация</h2>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div class="contact-details">
+                                    <h3>Адрес</h3>
+                                    <p>г. Тюмень, ул. Красина, 19</p>
+                                    <a href="#map" class="contact-link">Смотреть на карте →</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div class="contact-details">
+                                    <h3>Телефон</h3>
+                                    <p>+7 (900) 123-45-67</p>
+                                    <a href="tel:+79001234567" class="contact-link">Позвонить</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div class="contact-details">
+                                    <h3>Email</h3>
+                                    <p>info@athlete.com</p>
+                                    <a href="mailto:info@athlete.com" class="contact-link">Написать письмо</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Время работы -->
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h2>Время работы</h2>
+                        <div class="working-hours">
+                            <h3><i class="fas fa-calendar-alt"></i> Режим работы клуба</h3>
+                            <ul class="hours-list">
+                                <li>
+                                    <span class="day">Понедельник - Пятница</span>
+                                    <span class="time">07:00 - 23:00</span>
+                                </li>
+                                <li>
+                                    <span class="day">Суббота</span>
+                                    <span class="time">08:00 - 22:00</span>
+                                </li>
+                                <li>
+                                    <span class="day">Воскресенье</span>
+                                    <span class="time">09:00 - 21:00</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="working-hours" style="margin-top: 1.5rem;">
+                            <h3><i class="fas fa-user-tie"></i> Администрация</h3>
+                            <ul class="hours-list">
+                                <li>
+                                    <span class="day">Понедельник - Пятница</span>
+                                    <span class="time">10:00 - 20:00</span>
+                                </li>
+                                <li>
+                                    <span class="day">Суббота</span>
+                                    <span class="time">10:00 - 18:00</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Карта -->
+        <section class="map-section" id="map">
+            <div class="container">
+                <h2>Мы на карте</h2>
+                <div class="map-container">
+                    <iframe 
+                        src="https://yandex.ru/map-widget/v1/?um=constructor%3Ae3d55ced08df39bd0d4d3da0a8787fe6f300e5f6ac8af90a804dde375a0a899f&amp;source=constructor" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="map-address">
+                    <h3><i class="fas fa-map-pin"></i> Как добраться</h3>
+                    <p><strong>Адрес:</strong> г. Тюмень, ул. Красина, 19</p>
+                    <p><strong>Общественный транспорт:</strong> автобусы № 11, 17, 30 до остановки "Университетская"</p>
+                    <p><strong>Парковка:</strong> бесплатная парковка для клиентов на территории клуба</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма обратной связи -->
+    <section class="form-section" id="feedback-form">  
+        <div class="container">
+            <h2>Обратная связь</h2>
+                <div class="form-wrapper">
+                    <form class="feedback-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Ваше имя *</label>
+                                <input type="text" id="name" name="name" required placeholder="Иван Иванов">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Телефон *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+7 (900) 123-45-67">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="example@mail.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Тема сообщения</label>
+                            <select id="subject" name="subject">
+                                <option value="">Выберите тему</option>
+                                <option value="membership">Вопросы по абонементам</option>
+                                <option value="trainings">Запись на тренировку</option>
+                                <option value="personal">Персональный тренер</option>
+                                <option value="group">Групповые занятия</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Сообщение *</label>
+                            <textarea id="message" name="message" required placeholder="Напишите ваше сообщение..."></textarea>
+                        </div>
+                        <div class="form-submit">
+                            <button type="submit" class="btn">
+                                <i class="fas fa-paper-plane"></i> Отправить сообщение
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Социальные сети -->
+        <section class="social-section">
+            <div class="container">
+                <h2>Мы в социальных сетях</h2>
+                <p>Подписывайтесь на нас, чтобы быть в курсе новостей, акций и специальных предложений</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">
+                        <i class="fab fa-vk"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2025 Athlete Fitness Club | athlete.com</p>
+            <p>Клиентов онлайн: <span id="onlineUsers">0</span></p>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/onlineUsers.js"></script>
+    
+    <!-- Скрипт для формы и навигации -->
+    <script>
+        // Изменение шапки при скролле
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.contacts-header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Мобильное меню
+        const menuToggle = document.getElementById('menuToggle');
+        const menu = document.querySelector('.menu');
+        
+        if (menuToggle && menu) {
+            menuToggle.addEventListener('click', function() {
+                menu.classList.toggle('active');
+                menuToggle.textContent = menu.classList.contains('active') ? '✕' : '☰';
+            });
+            
+            // Закрытие меню при клике на ссылку
+            document.querySelectorAll('.menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.remove('active');
+                    menuToggle.textContent = '☰';
+                });
+            });
+        }
+
+        // Обработка формы
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Сбор данных формы
+                const formData = new FormData(this);
+                const formObject = {};
+                formData.forEach((value, key) => {
+                    formObject[key] = value;
+                });
+                
+                // В реальном проекте здесь был бы AJAX-запрос на сервер
+                console.log('Данные формы:', formObject);
+                
+                // Показ сообщения об успехе
+                alert('Спасибо! Ваше сообщение отправлено. Мы свяжемся с вами в ближайшее время.');
+                
+                // Очистка формы
+                this.reset();
+            });
+        }
+
+        // Маска для телефона
+        const phoneInput = document.getElementById('phone');
+        if (phoneInput) {
+            phoneInput.addEventListener('input', function(e) {
+                let value = this.value.replace(/\D/g, '');
+                
+                if (value.length > 0) {
+                    if (value[0] === '7' || value[0] === '8') {
+                        value = '+7' + value.substring(1);
+                    } else {
+                        value = '+7' + value;
+                    }
+                    
+                    // Форматирование номера
+                    let formatted = value.substring(0, 2);
+                    if (value.length > 2) formatted += ' (' + value.substring(2, 5);
+                    if (value.length > 5) formatted += ') ' + value.substring(5, 8);
+                    if (value.length > 8) formatted += '-' + value.substring(8, 10);
+                    if (value.length > 10) formatted += '-' + value.substring(10, 12);
+                    
+                    this.value = formatted;
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>

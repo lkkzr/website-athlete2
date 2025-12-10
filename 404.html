@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница не найдена — Athlete</title>
+    <meta name="description" content="Запрошенная страница не найдена. Вернитесь на главную страницу фитнес-клуба Athlete.">
+    
+    <!-- Стили -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Автоматическое перенаправление через 15 секунд -->
+    <meta http-equiv="refresh" content="15; url=index.html">
+    
+    <!-- Защита от копирования -->
+    <script>
+        document.addEventListener("contextmenu", event => event.preventDefault());
+        document.addEventListener("copy", event => event.preventDefault());
+        document.addEventListener("cut", event => event.preventDefault());
+    </script>
+</head>
+<body class="error-page">
+    <!-- Шапка -->
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="index.html">Athlete</a>
+            <nav class="main-nav">
+                <a href="index.html">Главная</a>
+                <a href="about.html">О нас</a>
+                <a href="services.html">Услуги</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <button id="menuToggle" class="menu-toggle" aria-label="Открыть меню">☰</button>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Герой-секция -->
+        <section class="error-hero">
+            <div class="container">
+                <div class="error-code">404</div>
+                <h1>Страница не найдена</h1>
+                <p>Извините, но страница, которую вы ищете, не существует или была перемещена.</p>
+                
+                <div class="error-countdown">
+                    Вы будете автоматически перенаправлены на главную страницу через <span id="countdown">15</span> секунд
+                </div>
+                
+                <div class="error-buttons">
+                    <a href="index.html" class="btn">
+                        <i class="fas fa-home"></i> Вернуться на главную
+                    </a>
+                    <a href="contacts.html#feedback-form" class="btn btn-outline">
+                        <i class="fas fa-phone"></i> Записаться на консультацию
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Дополнительная информация -->
+        <section class="error-features">
+            <div class="container">
+                <div class="error-feature">
+                    <i class="fas fa-search"></i>
+                    <h3>Проверьте адрес</h3>
+                    <p>Убедитесь, что URL-адрес введен правильно. Возможно, опечатка или страница была удалена.</p>
+                </div>
+                
+                <div class="error-feature">
+                    <i class="fas fa-sitemap"></i>
+                    <h3>Используйте навигацию</h3>
+                    <p>Воспользуйтесь меню вверху страницы, чтобы перейти к нужному разделу сайта.</p>
+                </div>
+                
+                <div class="error-feature">
+                    <i class="fas fa-headset"></i>
+                    <h3>Нужна помощь?</h3>
+                    <p>Если вы не можете найти нужную информацию, свяжитесь с нами по телефону или через форму обратной связи.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="error-footer">
+        <div class="container">
+            <p>© <span id="year">2025</span> Athlete Fitness Club | athlete.com</p>
+            <p>Клиентов онлайн: <span id="onlineUsers">0</span></p>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script>
+        // Обновление года в футере
+        document.getElementById('year').textContent = new Date().getFullYear();
+        
+        // Обратный отсчет для перенаправления
+        let seconds = 15;
+        const countdownElement = document.getElementById('countdown');
+        
+        const countdown = setInterval(() => {
+            seconds--;
+            countdownElement.textContent = seconds;
+            
+            if (seconds <= 0) {
+                clearInterval(countdown);
+                window.location.href = 'index.html';
+            }
+        }, 1000);
+    
+     
+        
+        // Обновляем каждые 8 секунд
+        setInterval(updateOnlineUsers, 8000);
+        updateOnlineUsers();
+        
+        // Мобильное меню
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.querySelector('.main-nav');
+        
+        if (menuToggle && mainNav) {
+            menuToggle.addEventListener('click', function() {
+                mainNav.classList.toggle('active');
+                menuToggle.textContent = mainNav.classList.contains('active') ? '✕' : '☰';
+            });
+            
+            document.querySelectorAll('.main-nav a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mainNav.classList.remove('active');
+                    menuToggle.textContent = '☰';
+                });
+            });
+        }
+    </script>
+</body>
+</html>
