@@ -2991,3 +2991,138 @@ h1, .site-title {
 }
 
 
+/* ===== КНОПКИ АВТОРИЗАЦИИ В ШАПКЕ ===== */
+.auth-buttons-header {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-left: auto;
+}
+
+.btn-auth {
+    padding: 8px 20px;
+    background: transparent;
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: var(--transition);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-auth:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--color-secondary);
+    transform: translateY(-2px);
+}
+
+.btn-auth-primary {
+    background: var(--gradient-primary);
+    border-color: transparent;
+}
+
+.btn-auth-primary:hover {
+    background: var(--gradient-secondary);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(14, 165, 233, 0.3);
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 768px) {
+    .auth-buttons-header {
+        margin-left: 0;
+        margin-top: 20px;
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .site-header .container {
+        flex-wrap: wrap;
+    }
+    
+    .main-nav {
+        order: 2;
+        width: 100%;
+    }
+    
+    .auth-buttons-header {
+        order: 1;
+    }
+}
+/* Дополнительные стили для улучшения кнопок */
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.auth-buttons-header {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.btn-auth {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-auth i {
+    font-size: 14px;
+}
+
+.btn-auth:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: var(--color-primary);
+    transform: translateY(-2px);
+}
+
+.btn-auth-primary {
+    background: linear-gradient(135deg, #0ea5e9 0%, #38bdf8 100%);
+    border: none;
+}
+
+.btn-auth-primary:hover {
+    background: linear-gradient(135deg, #f97316 0%, #fb923c 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(14, 165, 233, 0.3);
+}
+
+/* Мобильная версия */
+@media (max-width: 768px) {
+    .site-header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .auth-buttons-header {
+        order: 1;
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .main-nav {
+        order: 2;
+    }
+    
+    .menu-toggle {
+        order: 3;
+    }
+}
